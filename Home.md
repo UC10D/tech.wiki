@@ -3,4 +3,4 @@ whoami
 uc10d  
 
 ## android
-* [android项目结构介绍]()
+* [android项目结构介绍](https://github.com/UC10D/tech/blob/master/android/intro/README.md)
