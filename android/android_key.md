@@ -12,9 +12,27 @@
 文件2: 双击check_rsa.bat, 将xxx.apk改为xxx.zip,解压. 将META-INF中的xxx.RSA文件拖入, 会在当前文件夹生成rsa.log
 
 
-[check_key.bat](/uploads/0e4b9eb1506a3a32533f6bacdffee208/check_key.bat)
+check_key.bat
 
-[check_rsa.bat](/uploads/798d3b3d773563f6fa11ad1a659989ac/check_rsa.bat)
+```
+@echo off
+set /p key=拖入签名key文件
+echo %date% %time% >> key.log
+keytool -list -keystore %key%
+keytool -list -keystore %key% >> key.log
+pause 
+```
+
+check_rsa.bat
+
+```
+@echo off
+set /p rsa=拖入xx.RSA文件
+echo %date% %time% >> rsa.log
+keytool -printcert -file  %rsa%
+keytool -printcert -file  %rsa% >> rsa.log
+pause 
+```
 
 ### 命令行
 
