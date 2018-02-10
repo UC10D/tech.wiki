@@ -12,8 +12,3 @@ uc10d
 熟悉基本操作, 命令行
 
 * [git教程](https://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000)
-
-
-## docker
-
-* [docker入门到实践](https://yeasy.gitbooks.io/docker_practice/content/introduction/)
